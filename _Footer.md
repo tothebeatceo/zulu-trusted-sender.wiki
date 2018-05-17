@@ -1,0 +1,1 @@
+[My Bog ](http://beat.davidbarnes.ceo) | [eDM Industry Body](http://www.electronicdirect.marketing/) | [Responsible Marketing](https://zuluedm.com/why-eblastingsux/) | [ My iTunes Podcasts](https://itunes.apple.com/au/podcast/david-barnes-ceo/id1289087623?mt=2)
