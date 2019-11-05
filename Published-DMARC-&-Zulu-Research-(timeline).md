@@ -1,1 +1,0 @@
-My / Our research has been published in a timeline can be found here: [Research Timeline](https://zuluedm.com/trusted-sender/1.0/DMARCZuluTimeline.html)`https://zuluedm.com/trusted-sender/1.0/DMARCZuluTimeline.html`
