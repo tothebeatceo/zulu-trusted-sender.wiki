@@ -1,6 +1,6 @@
 Zulu Trusted Email Sender Community Initiative
 ==================================
-There is no reason for any email user to suffer from an email spoof attack. The technology, domain messaging and reporting conformance (DMARC) when implemented correctly,  will stop a domain from being spoofed. The technology is free, however required some implementation work to complete. 
+There is no reason for any email user to suffer from an email spoof attack. The technology, domain messaging and reporting conformance (DMARC) when implemented correctly,  will stop a domain from being spoofed. The technology is free, however required some implementation work to complete.  <a href="https://liberapay.com/zululabsshaka/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
 
 The **Zulu Trusted Email Sender Community Initiative**  is a project that is aimed to give email users the information and tools they need to understand and prevent any possible loss of adverse outcome from  spoof, SPAM and phishing emails. 
 
@@ -19,6 +19,7 @@ Five major project elements have been funded by Zulu Labs and are available to t
 5. [Trusted Sender Browser Extensions] (https://zuluedm.com/trusted-sender/trusted-sender-score-browser-extensions-plugins.php)
 
 ##Use of Funds (Donations)
+<a href="https://liberapay.com/zululabsshaka/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
 Donations will be put toward the following projects and costs
 
 - Infrastructure and running costs (virtualization environment)
