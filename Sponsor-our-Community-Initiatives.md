@@ -12,11 +12,11 @@ Development of free tools to provide visibility over a domain's email trust metr
 
 Five major project elements have been funded by Zulu Labs and are available to the public now at no cost. These include:
 
-1. [Trusted Sender Compliance Algorithm (Github)] (https://github.com/tothebeatceo/zulu-trusted-sender),
-2. [Trusted Sender Score] (https://zuluedm.com/trusted-sender/),
-3. [Email Authentication Adoption Research Data-sets] (https://zuluedm.com/trusted-sender/1.0),
-4. [Email Sender Check] (https://emailsendercheck.com),
-5. [Trusted Sender Browser Extensions] (https://zuluedm.com/trusted-sender/trusted-sender-score-browser-extensions-plugins.php)
+1. [Trusted Sender Compliance Algorithm](https://github.com/tothebeatceo/zulu-trusted-sender)
+2. [Trusted Sender Score](https://zuluedm.com/trusted-sender/),
+3. [Email Authentication Adoption Research Data-sets](https://zuluedm.com/trusted-sender/1.0)
+4. [Email Sender Check](https://emailsendercheck.com)
+5. [Trusted Sender Browser Extensions](https://zuluedm.com/trusted-sender/trusted-sender-score-browser-extensions-plugins.php)
 
 ## Use of Funds (Donations)
 
