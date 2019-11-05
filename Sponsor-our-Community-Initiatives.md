@@ -19,7 +19,9 @@ Five major project elements have been funded by Zulu Labs and are available to t
 5. [Trusted Sender Browser Extensions] (https://zuluedm.com/trusted-sender/trusted-sender-score-browser-extensions-plugins.php)
 
 ##Use of Funds (Donations)
+
 <a href="https://liberapay.com/zululabsshaka/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
+
 Donations will be put toward the following projects and costs
 
 - Infrastructure and running costs (virtualization environment)
