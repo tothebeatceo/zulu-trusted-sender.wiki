@@ -8,7 +8,7 @@ Mission
 ---------
 Development of free tools to provide visibility over a domain's email trust metrics, that is simple to understand and designed to eliminate spoof and unprotected email domains, for the prevention of cyber email attacks against at any email user.
 
-##Trusted Email Sender Project Releases
+## Trusted Email Sender Project Releases
 
 Five major project elements have been funded by Zulu Labs and are available to the public now at no cost. These include:
 
@@ -18,7 +18,7 @@ Five major project elements have been funded by Zulu Labs and are available to t
 4. [Email Sender Check] (https://emailsendercheck.com),
 5. [Trusted Sender Browser Extensions] (https://zuluedm.com/trusted-sender/trusted-sender-score-browser-extensions-plugins.php)
 
-##Use of Funds (Donations)
+## Use of Funds (Donations)
 
 <a href="https://liberapay.com/zululabsshaka/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
 
