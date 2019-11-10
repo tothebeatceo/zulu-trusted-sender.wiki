@@ -6,7 +6,7 @@ To trust an email means that all of the necessary technical tasks are complete a
 
 This project is designed to provide an simple to use too for email users to quickly understand if a URL (website / email domain) can and should be trusted. It has and will prevent successful spook and phishing attacks and as a by product reduce SPAM volumes significantly. 
 
-One Project using the original algorithm is ![Trusted Sender Score](https://zuluedm.com/trusted-sender/) and is part of our community initiative. It is expensive to maintain and build all of the necessary additions and improvements and we would love some help. <a href="https://liberapay.com/zululabsshaka/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
+One Project using the original algorithm is <a href="https://zuluedm.com/trusted-sender/">Trusted Sender Score</a> and is part of our community initiative. It is expensive to maintain and build all of the necessary additions and improvements and we would love some help. <a href="https://liberapay.com/zululabsshaka/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
 
 |    <a href="http://www.youtube.com/watch?feature=player_embedded&v=kTta4nn_IuI" target="_blank"><img src="http://img.youtube.com/vi/kTta4nn_IuI/0.jpg" alt="Trusted Sender Score" width="640" height="480" border="0" /></a>    |
 |:-------------:| 
